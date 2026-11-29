@@ -14,7 +14,7 @@ import styles from "./ContinueWatchingCard.module.css";
 import { BLUR_HEIGHT, BLUR_WIDTH, drawBlurredArtwork } from "./drawBlurredArtwork";
 import { observeArtworkVisibility } from "./observeArtworkVisibility";
 
-export type ContinueCardDetails = "below" | "overlay";
+export type ContinueCardDetails = "below" | "overlay" | "bare";
 
 interface Props {
   coverArt?: boolean;
@@ -118,6 +118,7 @@ export const ContinueWatchingCard = memo(
             />
           )}
           {details === "below" && <ContinueWatchingSourceBadge env={env} item={item} />}
+          {details === "bare" && <ContinueProgress progress={progress} />}
           {details === "overlay" && (
             <div
               class={styles.overlay}
