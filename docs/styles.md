@@ -35,7 +35,9 @@ a variable with its own value as the fallback, for example
 `border-radius: var(--home-card-radius, 10px)`, so Classic and Glass leave them
 unset:
 
-- type: `--font-ui`, `--app-label-weight`, `--header-tab-weight`,
+- type: `--font-ui`, `--font-ui-descent` (room kept under the last line of a
+  clamped title, for fonts whose letters reach below a tight line height),
+  `--app-label-weight`, `--header-tab-weight`,
   `--home-section-heading-weight`, `--home-section-heading-tracking`,
   `--continue-title-weight`, `--clock-date-weight`, `--clock-time-weight`,
   `--clock-digits-font`, `--clock-digits-weight`, `--clock-digits-shadow`, `--clock-period-shadow`, `--clock-colon-opacity`,
@@ -62,6 +64,7 @@ unset:
   `--header-status-divider`;
 - Settings: `--choice-selected-text`, `--settings-category-icon`,
   `--settings-scroll-ring-room`, `--settings-card-unselected-opacity`;
+- focus caption: `--caption-progress-track`;
 - spacing and toast: `--home-row-clearance`, `--toast-text`, `--toast-shadow`.
 
 The three `--input-connected-*` text variables are declared in each theme file,
